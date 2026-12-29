@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "AttachedDocumentId": "<inteiro>",
+      "LastUpdateDate": "<data-hora>",
+      "LastUpdatedBy": "<texto>",
+      "DatatypeCode": "FILE",
+      "FileName": "<texto>",
+      "DmFolderPath": null,
+      "DmDocumentId": "<texto>",
+      "DmVersionNumber": "<texto>",
+      "Url": null,
+      "CategoryName": "OKC_DOCUMENTS_PCD",
+      "UserName": "<texto>",
+      "Uri": null,
+      "FileUrl": "<texto>",
+      "UploadedText": null,
+      "UploadedFileContentType": "application/pdf",
+      "UploadedFileLength": "<inteiro>",
+      "UploadedFileName": null,
+      "ContentRepositoryFileShared": "<texto>",
+      "Title": "<texto>",
+      "Description": "<texto>",
+      "ErrorStatusCode": null,
+      "ErrorStatusMessage": null,
+      "CreatedBy": "<texto>",
+      "CreationDate": "<data-hora>",
+      "ExpirationDate": null,
+      "LastUpdatedByUserName": "<texto>",
+      "CreatedByUserName": "<texto>",
+      "AsyncTrackerId": null,
+      "DownloadInfo": "<texto>",
+      "PostProcessingAction": null,
+      "links": [
+        {
+          "rel": "self",
+          "name": "ContractDocuments",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}/child/ContractDocuments/{id}"
+        },
+        {
+          "rel": "canonical",
+          "name": "ContractDocuments",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}/child/ContractDocuments/{id}"
+        },
+        {
+          "rel": "parent",
+          "name": "contracts",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}"
+        },
+        {
+          "rel": "enclosure",
+          "name": "FileContents",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/child/ContractDocuments/{id}/enclosure/FileContents"
+        },
+        {
+          "rel": "enclosure",
+          "name": "FileWebImage",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/child/ContractDocuments/{id}/enclosure/FileWebImage"
+        }
+      ]
+    }
+  ],
+  "count": "<inteiro>",
+  "hasMore": false,
+  "limit": "<inteiro>",
+  "offset": "<inteiro>",
+  "links": [
+    {
+      "rel": "self",
+      "name": "ContractDocuments",
+      "kind": "collection",
+      "href": "{BASE}/contracts/{id}/child/ContractDocuments"
+    }
+  ]
+}

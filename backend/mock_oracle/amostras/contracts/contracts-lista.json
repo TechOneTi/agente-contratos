@@ -1,0 +1,1058 @@
+{
+  "items": [
+    {
+      "Id": "<inteiro>",
+      "MajorVersion": "<inteiro>",
+      "ExternalSource": "<texto>",
+      "ExternalKey": "<texto>",
+      "InvConvRateTypeName": null,
+      "InvConvRateDateTypeName": null,
+      "OrgName": "<texto>",
+      "OrgId": "<inteiro>",
+      "ContractTypeName": "<texto>",
+      "ContractClass": "<texto>",
+      "ContractTypeId": "<inteiro>",
+      "ContractNumber": "<texto>",
+      "ContractNumberModifier": null,
+      "Cognomen": "<texto>",
+      "BuyOrSell": "B",
+      "PartyId": "<inteiro>",
+      "PartyName": "<texto>",
+      "InvOrganizationId": "<inteiro>",
+      "StsCode": "EXPIRED",
+      "CurrencyCode": "BRL",
+      "StartDate": "<data>",
+      "EndDate": "<data>",
+      "TrnCode": null,
+      "SupplierId": "<inteiro>",
+      "SupplierSiteId": "<inteiro>",
+      "InvConvRateType": null,
+      "InvConvRateDateType": null,
+      "InvConvRateDate": null,
+      "InvTrxTypeId": null,
+      "InvTrxTypeName": null,
+      "InvPrepayTrxTypeId": null,
+      "InvPrepayTrxTypeName": null,
+      "BillToAccountId": null,
+      "BillToAccount": null,
+      "BillToAccountNumber": null,
+      "BillToSiteUseId": null,
+      "BillToSiteUseLocation": null,
+      "BillToAddress": null,
+      "ShipToAccountId": null,
+      "ShipToAccount": null,
+      "ShipToAccountNumber": null,
+      "ShipToSiteUseId": null,
+      "ShipToSiteUseLocation": null,
+      "ShipToAddress": null,
+      "ShipToAccountDescription": null,
+      "SoldToAccountId": null,
+      "SoldToAccount": null,
+      "SoldToAccountNumber": null,
+      "SoldToSiteId": null,
+      "SoldToNumber": null,
+      "SoldToAddress": null,
+      "SoldToAccountDescription": null,
+      "ShipInvOrgId": null,
+      "RecvInvOrgId": "<inteiro>",
+      "LegalEntityId": "<inteiro>",
+      "OutputTaxClassificationCode": null,
+      "DateApproved": "<data>",
+      "DatetimeCancelled": null,
+      "DateSigned": "<data>",
+      "DateTerminated": null,
+      "TerminateCancelSource": null,
+      "ContributionPercent": null,
+      "BillSequence": null,
+      "OverallRiskCode": null,
+      "ShortDescription": null,
+      "Description": "<texto>",
+      "HoldReasonCode": null,
+      "HoldUntilDate": null,
+      "AmendmentEffectiveDate": null,
+      "TaxExemptionControl": null,
+      "ExemptCertificateNumber": null,
+      "ExemptReasonCode": null,
+      "ProjectEnabledFlag": false,
+      "OutputTaxSetId": null,
+      "PartyObjectType": "<texto>",
+      "PrimaryLedgerId": "<inteiro>",
+      "CustomerPartyId": null,
+      "CustomerPartySiteId": null,
+      "GeneratedInvoiceStatus": null,
+      "OwningOrgId": null,
+      "NetInvoiceFlag": null,
+      "VersionType": "<texto>",
+      "OwningOrgName": null,
+      "TaxClassificationMeaning": null,
+      "ExemptionReasonMeaning": null,
+      "FreightTerms": null,
+      "FOB": null,
+      "ApTermsId": "<inteiro>",
+      "TermsEnabledFlag": true,
+      "AmendRenderedFlag": "<texto>",
+      "DeleteRenderedFlag": "<texto>",
+      "ShipToLocationId": "<inteiro>",
+      "CancelRenderedFlag": false,
+      "AssignUserRenderedFlag": "<texto>",
+      "CloseRenderedFlag": "<texto>",
+      "ApplyHoldRenderedFlag": "<texto>",
+      "RemoveHoldRenderedFlag": "<texto>",
+      "RevertRenderedFlag": "<texto>",
+      "SignContractRenderedFlag": "<texto>",
+      "ServiceEnabledFlag": "<texto>",
+      "EstimatedAmount": "<decimal>",
+      "TaxAmount": null,
+      "LastUpdateDate": "<data-hora>",
+      "LastUpdateLogin": "<texto>",
+      "LastUpdatedBy": "<texto>",
+      "VersionEnabledFlag": false,
+      "SubmitRenderedFlag": "<texto>",
+      "CreatedBy": "<texto>",
+      "CreationDate": "<data-hora>",
+      "CurrencyConversionEnabledFlag": null,
+      "LedgerCurrency": "<texto>",
+      "BilltoLocationId": "<inteiro>",
+      "StopApprovalRenderedFlag": "<texto>",
+      "ValidateContractRenderedFlag": "<texto>",
+      "AgreedAmount": "<inteiro>",
+      "AgreementAmountLimit": "<inteiro>",
+      "MinimumReleaseAmount": "<inteiro>",
+      "EncumbranceLevel": null,
+      "CarrierId": null,
+      "CarrierName": null,
+      "CloseReason": null,
+      "CancelReason": null,
+      "AuthoringPartyCode": "<texto>",
+      "PCDFileName": "<texto>",
+      "HoldReasonMeaning": null,
+      "PrimaryPartyId": "<inteiro>",
+      "OrigSystemId": null,
+      "OrigSystemReference": null,
+      "OrigSystemSourceCode": null,
+      "ItemSourceCode": "<texto>",
+      "StateTransitionFlowName": null,
+      "StateTransitionFlowState": "<texto>",
+      "UserStatusCode": null,
+      "AssigneeType": null,
+      "AssigneeId": null,
+      "Assignee": null,
+      "CustomerPONumber": null,
+      "ApprovalNote": "<texto>",
+      "AccessLevel": "<texto>",
+      "ContractEditableFlag": "<texto>",
+      "TemplateFlag": false,
+      "BillingSalesrepId": null,
+      "BillingSalesrepName": null,
+      "EnableManageSignature": "<texto>",
+      "ReopenEnabledFlag": false,
+      "VersionDescription": "<texto>",
+      "AllowTeamUserBUAccess": "<texto>",
+      "PriceList": null,
+      "AdjustmentBasis": null,
+      "CommitmentAmount": "<inteiro>",
+      "DiscountPercent": null,
+      "AllowGrantContractType": "<texto>",
+      "PriceListName": null,
+      "TrnCodeSetId": null,
+      "HoldReasonCodeSetId": null,
+      "WebServiceFlag": null,
+      "TermsTemplateId": null,
+      "ContractOwnerId": null,
+      "Status": "<texto>",
+      "BuyOrSell_Meaning": "<texto>",
+      "AuthoringPartyMeaning": "<texto>",
+      "InvOrgName": "<texto>",
+      "Supplier": "<texto>",
+      "SupplierSite": "<texto>",
+      "ShipInvOrg": null,
+      "RecvInvOrg": "<texto>",
+      "Currency": "<texto>",
+      "UserStatusMeaning": null,
+      "LegalEntityName": "<texto>",
+      "ShipToOrgLocation": "<texto>",
+      "BillToLocation": "<texto>",
+      "AllowLinesFlag": true,
+      "EnableElectronicSignFlag": false,
+      "ContractTrueValue": null,
+      "ShipToPartyId": null,
+      "PricingStrategyId": null,
+      "PricingStrategyName": null,
+      "PricingSegmentCode": null,
+      "PricingEffectivityDate": "<data-hora>",
+      "ShipToPartyName": null,
+      "ShipToPartySiteLocation": null,
+      "CustomerPartyName": null,
+      "TermsTemplateName": null,
+      "TrxnExtensionId": null,
+      "BillToAccountPartyId": null,
+      "RenewalType": null,
+      "UnderMigrationFlag": null,
+      "TargetLineName": null,
+      "TargetLineId": null,
+      "TargetLineMajorVer": null,
+      "ContractId": "<inteiro>",
+      "CorpCurrencyCode": "<texto>",
+      "CurcyConvRateType": "<texto>",
+      "PrimarySalesrepId": null,
+      "AmendNoVersionFlag": false,
+      "AutoSendForSignature": "<texto>",
+      "PriceApplicationRule": "<texto>",
+      "EsignTemplateId": null,
+      "SignContract": null,
+      "SendForSignature": null,
+      "NonStandardClauseCount": "<texto>",
+      "CancelReasonSetCode": null,
+      "CloseReasonSetCode": null,
+      "HoldReasonSetCode": null,
+      "ContractPuid": "<texto>",
+      "EncumbranceLevelMeaning": null,
+      "FOBMeaning": null,
+      "FreightTermsMeaning": null,
+      "TaxExemptionControlMeaning": null,
+      "SourceDocumentId": null,
+      "SourceDocumentSystemCode": null,
+      "SourceDocumentDisplayNumber": null,
+      "ApTermsName": "<texto>",
+      "RunContractExpertFlag": null,
+      "DocumentType": "ECM_BUY",
+      "ShareWithExternalPartyYn": "<texto>",
+      "BaseContractYN": "<texto>",
+      "SkipPDPFlag": null,
+      "InterCompanyFlag": false,
+      "InterProjectFlag": false,
+      "LineClassCode": null,
+      "AiSummaryAttachInApprovalFlag": null,
+      "AiSummaryGenerateDate": null,
+      "AiSummaryPcdIncludedFlag": true,
+      "AiSummaryRequestId": null,
+      "AiSummaryRequestStatus": null,
+      "AiSummaryRequestStatusMeaning": null,
+      "SourceDocumentSystemMeaning": null,
+      "ContractTermsSourceCode": null,
+      "SimpleContractYn": null,
+      "TermsAuthoringPartyCode": null,
+      "TermsAuthoringPartyMeaning": null,
+      "ContractTermsSourceMeaning": null,
+      "FulfillmentStatus": null,
+      "FulfillmentStatusMeaning": null,
+      "PoDocumentStyleDisplay": null,
+      "PoDocumentStatusDisplay": null,
+      "PoSupplierName": null,
+      "PoHeaderId": null,
+      "PoVersionId": null,
+      "ProcessingId": null,
+      "ShareInSupplierPortalRenderedFlag": false,
+      "RedwoodFlag": null,
+      "ExtractKeyTermsRenderedFlag": false,
+      "PoDocumentNumber": null,
+      "AiSummSubmittedBy": null,
+      "AiSummSubmittedDate": null,
+      "AiSummSubmittedByDispName": null,
+      "ContractConstant": "<texto>",
+      "FulfillmentChrId": null,
+      "CollaborationFlag": null,
+      "SharepointLocation": null,
+      "AssignedDate": null,
+      "SeverityCode": null,
+      "SeverityCodeMeaning": null,
+      "UpldNegFeedbackRenderedFlag": "<texto>",
+      "CollaborationPlatformCode": null,
+      "SharepointSiteUrl": null,
+      "UserTransitionCodes": "<texto>",
+      "EligibleForRiskScoringYn": null,
+      "EnableContComplianceFlag": null,
+      "ApprovalHistoryIdentificationKey": "<texto>",
+      "ApprHistArchived": "<texto>",
+      "links": [
+        {
+          "rel": "self",
+          "name": "contracts",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}"
+        },
+        {
+          "rel": "canonical",
+          "name": "contracts",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "GeneratedInvoiceStatusVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/GeneratedInvoiceStatusVA"
+        },
+        {
+          "rel": "lov",
+          "name": "InvConvRateTypeLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/InvConvRateTypeLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "BillToAccountLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/BillToAccountLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ApTermsLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ApTermsLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "TaxExemptCertificatePVO1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "ShipToAcctNumberLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ShipToAcctNumberLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "PriceApplicationRuleVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/PriceApplicationRuleVA"
+        },
+        {
+          "rel": "lov",
+          "name": "LookupPVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/LookupPVA"
+        },
+        {
+          "rel": "lov",
+          "name": "RecvInvOrgLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/RecvInvOrgLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "BillToAcctNumberLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/BillToAcctNumberLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "CarrierLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/CarrierLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "FOBPVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/FOBPVA"
+        },
+        {
+          "rel": "lov",
+          "name": "InvPrepayTransactionTypeVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/InvPrepayTransactionTypeVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ContractClassLookupVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ContractClassLookupVA"
+        },
+        {
+          "rel": "lov",
+          "name": "InvOrgNameLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/InvOrgNameLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ContractSetIdLookUpVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ContractSetIdLookUpVA"
+        },
+        {
+          "rel": "lov",
+          "name": "BillToLocationExtLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/BillToLocationExtLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "OwningOrgLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/OwningOrgLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ShipToPartyVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ShipToPartyVA"
+        },
+        {
+          "rel": "lov",
+          "name": "SourceDocumentSystemVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/SourceDocumentSystemVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ExemptionHandlingVA1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "AdjustmentBasisVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/AdjustmentBasisVA"
+        },
+        {
+          "rel": "lov",
+          "name": "SoldToAccountLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/SoldToAccountLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ContractTypeWithBusFuncLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ContractTypeWithBusFuncLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ShipToSiteUseLocationLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ShipToSiteUseLocationLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "SalesrepRaPVOLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/SalesrepRaPVOLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "LegalEntityAllVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/LegalEntityAllVA"
+        },
+        {
+          "rel": "lov",
+          "name": "MergeParentLineLOVVO1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "SupplierSiteLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/SupplierSiteLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "CurrencyPVO1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "BillToSiteUseLocationLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/BillToSiteUseLocationLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ShipInvOrgLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ShipInvOrgLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ShipToOrgLocationExtLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ShipToOrgLocationExtLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "VPartyVO2",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "BusinessUnitAllVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/BusinessUnitAllVA"
+        },
+        {
+          "rel": "lov",
+          "name": "SoldToAcctNumberLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/SoldToAcctNumberLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "PriceListLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/PriceListLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ShipToAccountLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ShipToAccountLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "FulfillmentDetailsVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/FulfillmentDetailsVA"
+        },
+        {
+          "rel": "lov",
+          "name": "SoldToSiteUseLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/SoldToSiteUseLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "AuthoringPartyLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/AuthoringPartyLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ShipToPartySiteVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ShipToPartySiteVA"
+        },
+        {
+          "rel": "lov",
+          "name": "EncumbranceLevelPVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/EncumbranceLevelPVA"
+        },
+        {
+          "rel": "lov",
+          "name": "YesNoLookup1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "InvTransactionTypeVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/InvTransactionTypeVA"
+        },
+        {
+          "rel": "lov",
+          "name": "RenewalTypeLookupPVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/RenewalTypeLookupPVA"
+        },
+        {
+          "rel": "lov",
+          "name": "OutputTaxClassificationsLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/OutputTaxClassificationsLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "FreightTermsPVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/FreightTermsPVA"
+        },
+        {
+          "rel": "lov",
+          "name": "SupplierLOVVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/SupplierLOVVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ContractTypeAllVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ContractTypeAllVA"
+        },
+        {
+          "rel": "lov",
+          "name": "ContractStatusLookupVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/ContractStatusLookupVA"
+        },
+        {
+          "rel": "lov",
+          "name": "InvConvRateDateTypeVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/InvConvRateDateTypeVA"
+        },
+        {
+          "rel": "lov",
+          "name": "BuyOrSellMeaningPVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/lov/BuyOrSellMeaningPVA"
+        },
+        {
+          "rel": "child",
+          "name": "AiGenerateSummaryDocs",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/AiGenerateSummaryDocs"
+        },
+        {
+          "rel": "child",
+          "name": "BillPlan",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/BillPlan"
+        },
+        {
+          "rel": "child",
+          "name": "BillingControl",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/BillingControl"
+        },
+        {
+          "rel": "child",
+          "name": "ContractApprovalHistory",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractApprovalHistory"
+        },
+        {
+          "rel": "child",
+          "name": "ContractArchivedApproval",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractArchivedApproval"
+        },
+        {
+          "rel": "child",
+          "name": "ContractClause",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractClause"
+        },
+        {
+          "rel": "child",
+          "name": "ContractDeviatingClauses",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractDeviatingClauses"
+        },
+        {
+          "rel": "child",
+          "name": "ContractDocuments",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractDocuments"
+        },
+        {
+          "rel": "child",
+          "name": "ContractEsignHistory",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractEsignHistory"
+        },
+        {
+          "rel": "child",
+          "name": "ContractHeaderFlexfieldVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractHeaderFlexfieldVA"
+        },
+        {
+          "rel": "child",
+          "name": "ContractHeaderTranslation",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractHeaderTranslation"
+        },
+        {
+          "rel": "child",
+          "name": "ContractLine",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractLine"
+        },
+        {
+          "rel": "child",
+          "name": "ContractParty",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty"
+        },
+        {
+          "rel": "child",
+          "name": "ContractRestApprovalHistory",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractRestApprovalHistory"
+        },
+        {
+          "rel": "child",
+          "name": "ContractStatusHistory",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractStatusHistory"
+        },
+        {
+          "rel": "child",
+          "name": "ContractTerms",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractTerms"
+        },
+        {
+          "rel": "child",
+          "name": "ExternalSharedDocuments",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ExternalSharedDocuments"
+        },
+        {
+          "rel": "child",
+          "name": "InternalSharedDocuments",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/InternalSharedDocuments"
+        },
+        {
+          "rel": "child",
+          "name": "NegotiationFeedbackDocs",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/NegotiationFeedbackDocs"
+        },
+        {
+          "rel": "child",
+          "name": "Note",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/Note"
+        },
+        {
+          "rel": "child",
+          "name": "RelatedDocument",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/RelatedDocument"
+        },
+        {
+          "rel": "child",
+          "name": "RevenuePlan",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/RevenuePlan"
+        },
+        {
+          "rel": "child",
+          "name": "SalesCredit",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/SalesCredit"
+        },
+        {
+          "rel": "child",
+          "name": "Section",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/Section"
+        },
+        {
+          "rel": "child",
+          "name": "SupportingDocuments",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/SupportingDocuments"
+        },
+        {
+          "rel": "child",
+          "name": "TermsUploadedRevisionsCount",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/TermsUploadedRevisionsCount"
+        },
+        {
+          "rel": "child",
+          "name": "UploadedRevisions",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/UploadedRevisions"
+        },
+        {
+          "rel": "child",
+          "name": "contractKeyTermExtracts",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/contractKeyTermExtracts"
+        },
+        {
+          "rel": "child",
+          "name": "smartActions",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/smartActions"
+        },
+        {
+          "rel": "action",
+          "name": "validateContract",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/validateContract"
+        },
+        {
+          "rel": "action",
+          "name": "createVersion",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/createVersion"
+        },
+        {
+          "rel": "action",
+          "name": "revertContract",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/revertContract"
+        },
+        {
+          "rel": "action",
+          "name": "sign",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/sign"
+        },
+        {
+          "rel": "action",
+          "name": "submitForApproval",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/submitForApproval"
+        },
+        {
+          "rel": "action",
+          "name": "downloadLatestContractDocument",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/downloadLatestContractDocument"
+        },
+        {
+          "rel": "action",
+          "name": "classifyKeyTerms",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/classifyKeyTerms"
+        },
+        {
+          "rel": "action",
+          "name": "stopApproval",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/stopApproval"
+        },
+        {
+          "rel": "action",
+          "name": "getUpdatableAttributes",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/getUpdatableAttributes"
+        },
+        {
+          "rel": "action",
+          "name": "reopen",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/reopen"
+        },
+        {
+          "rel": "action",
+          "name": "getAllInternalPartyContacts",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/getAllInternalPartyContacts"
+        },
+        {
+          "rel": "action",
+          "name": "getAllExternalPartyContacts",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/getAllExternalPartyContacts"
+        },
+        {
+          "rel": "action",
+          "name": "downloadAIContractSummaryPDF",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/downloadAIContractSummaryPDF"
+        },
+        {
+          "rel": "action",
+          "name": "isContractRedwoodCompatible",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/isContractRedwoodCompatible"
+        },
+        {
+          "rel": "action",
+          "name": "getDefaultTermsTemplate",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/getDefaultTermsTemplate"
+        },
+        {
+          "rel": "action",
+          "name": "removeAssignee",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/removeAssignee"
+        },
+        {
+          "rel": "action",
+          "name": "applyHold",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/applyHold"
+        },
+        {
+          "rel": "action",
+          "name": "removeHold",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/removeHold"
+        },
+        {
+          "rel": "action",
+          "name": "cancel",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/cancel"
+        },
+        {
+          "rel": "action",
+          "name": "duplicate",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/duplicate"
+        },
+        {
+          "rel": "action",
+          "name": "preview",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/preview"
+        },
+        {
+          "rel": "action",
+          "name": "close",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/close"
+        },
+        {
+          "rel": "action",
+          "name": "amend",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/amend"
+        },
+        {
+          "rel": "action",
+          "name": "extractKeyTermValues",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/extractKeyTermValues"
+        },
+        {
+          "rel": "action",
+          "name": "downloadContractTermsInWord",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/downloadContractTermsInWord"
+        },
+        {
+          "rel": "action",
+          "name": "generateContractSummary",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/generateContractSummary"
+        },
+        {
+          "rel": "action",
+          "name": "shareInSupplierPortal",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/shareInSupplierPortal"
+        },
+        {
+          "rel": "action",
+          "name": "createContractEnvelopeForSignature",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/createContractEnvelopeForSignature"
+        },
+        {
+          "rel": "action",
+          "name": "manageContractEnvelopeStatus",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/manageContractEnvelopeStatus"
+        },
+        {
+          "rel": "action",
+          "name": "manageContractSignatureEnvelope",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/manageContractSignatureEnvelope"
+        },
+        {
+          "rel": "action",
+          "name": "removeContractTerms",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/removeContractTerms"
+        },
+        {
+          "rel": "action",
+          "name": "getSignedContractEnvelopeHistoryUrl",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/getSignedContractEnvelopeHistoryUrl"
+        },
+        {
+          "rel": "action",
+          "name": "addContractTermsStructured",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/addContractTermsStructured"
+        },
+        {
+          "rel": "action",
+          "name": "addContractTermsAttachedDocument",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/addContractTermsAttachedDocument"
+        },
+        {
+          "rel": "action",
+          "name": "assignUser",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/assignUser"
+        },
+        {
+          "rel": "action",
+          "name": "raiseUserTransitionEvent",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/raiseUserTransitionEvent"
+        },
+        {
+          "rel": "action",
+          "name": "addEssJobEntryForTracking",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/addEssJobEntryForTracking"
+        },
+        {
+          "rel": "action",
+          "name": "checkAndUpdateEssJobStatus",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/checkAndUpdateEssJobStatus"
+        },
+        {
+          "rel": "action",
+          "name": "getAsyncInvokeAgentJobId",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/getAsyncInvokeAgentJobId"
+        },
+        {
+          "rel": "action",
+          "name": "upsertDeviatingClauses",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/upsertDeviatingClauses"
+        },
+        {
+          "rel": "action",
+          "name": "updateClauseTextByTitle",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/updateClauseTextByTitle"
+        },
+        {
+          "rel": "action",
+          "name": "previewAndAttach",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/action/previewAndAttach"
+        },
+        {
+          "rel": "enclosure",
+          "name": "AiSummary",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/enclosure/AiSummary"
+        }
+      ]
+    }
+  ],
+  "totalResults": "<inteiro>",
+  "count": "<inteiro>",
+  "hasMore": true,
+  "limit": "<inteiro>",
+  "offset": "<inteiro>",
+  "links": [
+    {
+      "rel": "self",
+      "name": "contracts",
+      "kind": "collection",
+      "href": "{BASE}/contracts"
+    },
+    {
+      "rel": "action",
+      "name": "getContractsLatestKeyTerms",
+      "kind": "other",
+      "href": "{BASE}/contracts/action/getContractsLatestKeyTerms"
+    },
+    {
+      "rel": "action",
+      "name": "getEligibleContractsDeviatingClauses",
+      "kind": "other",
+      "href": "{BASE}/contracts/action/getEligibleContractsDeviatingClauses"
+    }
+  ]
+}

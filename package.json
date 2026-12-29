@@ -1,0 +1,12 @@
+{
+  "name": "agente-contratos",
+  "private": true,
+  "description": "Agente de Análise de Contratos – Oracle Fusion Procurement (VGTECH)",
+  "scripts": {
+    "dev": "bash scripts/dev.sh",
+    "dev:mock": "ORACLE_MOCK=true AI_MODE=mock bash scripts/dev.sh",
+    "test": "cd backend && .venv/bin/python -m pytest",
+    "build": "npm --prefix frontend run build",
+    "setup": "bash scripts/setup.sh"
+  }
+}

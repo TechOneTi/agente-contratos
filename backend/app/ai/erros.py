@@ -1,0 +1,2 @@
+class ErroAnalise(Exception):
+    pass

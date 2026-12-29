@@ -1,0 +1,168 @@
+{
+  "items": [
+    {
+      "Id": "<inteiro>",
+      "PartyRoleCode": "CUSTOMER",
+      "Role": "<texto>",
+      "PartyId": "<inteiro>",
+      "PartyName": "<texto>",
+      "MajorVersion": "<inteiro>",
+      "SignedBy": null,
+      "SignedDate": null,
+      "SignerRole": null,
+      "PartyNumber": "<texto>",
+      "ExternalSource": "<texto>",
+      "ExternalKey": "<texto>",
+      "HeaderStartDate": "<data>",
+      "DeleteFlag": null,
+      "PartyNameLOVSwitcher": "<texto>",
+      "ContractClass": "<texto>",
+      "PartyRolePuid": "<texto>",
+      "PartyEditableFlag": "<texto>",
+      "links": [
+        {
+          "rel": "self",
+          "name": "ContractParty",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}"
+        },
+        {
+          "rel": "canonical",
+          "name": "ContractParty",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}"
+        },
+        {
+          "rel": "parent",
+          "name": "contracts",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "PartyRoleSourceVO3",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "PartyRoleSourceVO1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "PartyGenericVO1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/lov/{id}"
+        },
+        {
+          "rel": "child",
+          "name": "ContractPartyContact",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/child/ContractPartyContact"
+        },
+        {
+          "rel": "child",
+          "name": "ContractPartyFlexfieldVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/child/ContractPartyFlexfieldVA"
+        },
+        {
+          "rel": "action",
+          "name": "getUpdatableAttributes",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/action/getUpdatableAttributes"
+        }
+      ]
+    },
+    {
+      "Id": "<inteiro>",
+      "PartyRoleCode": "SUPPLIER",
+      "Role": "<texto>",
+      "PartyId": "<inteiro>",
+      "PartyName": "<texto>",
+      "MajorVersion": "<inteiro>",
+      "SignedBy": null,
+      "SignedDate": null,
+      "SignerRole": null,
+      "PartyNumber": "<texto>",
+      "ExternalSource": "<texto>",
+      "ExternalKey": "<texto>",
+      "HeaderStartDate": "<data>",
+      "DeleteFlag": null,
+      "PartyNameLOVSwitcher": "<texto>",
+      "ContractClass": "<texto>",
+      "PartyRolePuid": "<texto>",
+      "PartyEditableFlag": "<texto>",
+      "links": [
+        {
+          "rel": "self",
+          "name": "ContractParty",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}"
+        },
+        {
+          "rel": "canonical",
+          "name": "ContractParty",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}"
+        },
+        {
+          "rel": "parent",
+          "name": "contracts",
+          "kind": "item",
+          "href": "{BASE}/contracts/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "PartyRoleSourceVO3",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "PartyRoleSourceVO1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/lov/{id}"
+        },
+        {
+          "rel": "lov",
+          "name": "PartyGenericVO1",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/lov/{id}"
+        },
+        {
+          "rel": "child",
+          "name": "ContractPartyContact",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/child/ContractPartyContact"
+        },
+        {
+          "rel": "child",
+          "name": "ContractPartyFlexfieldVA",
+          "kind": "collection",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/child/ContractPartyFlexfieldVA"
+        },
+        {
+          "rel": "action",
+          "name": "getUpdatableAttributes",
+          "kind": "other",
+          "href": "{BASE}/contracts/{id}/child/ContractParty/{id}/action/getUpdatableAttributes"
+        }
+      ]
+    }
+  ],
+  "count": "<inteiro>",
+  "hasMore": false,
+  "limit": "<inteiro>",
+  "offset": "<inteiro>",
+  "links": [
+    {
+      "rel": "self",
+      "name": "ContractParty",
+      "kind": "collection",
+      "href": "{BASE}/contracts/{id}/child/ContractParty"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "items": [],
+  "count": "<inteiro>",
+  "hasMore": false,
+  "limit": "<inteiro>",
+  "offset": "<inteiro>",
+  "links": [
+    {
+      "rel": "self",
+      "name": "ExternalSharedDocuments",
+      "kind": "collection",
+      "href": "{BASE}/contracts/{id}/child/ExternalSharedDocuments"
+    }
+  ]
+}
